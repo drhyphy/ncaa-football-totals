@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-05T22:15:44.065975+00:00",
+  "as_of": "2026-12-06T03:28:00.364898+00:00",
   "positions_with_clv": 23,
   "positions": [
     {
@@ -467,20 +467,9 @@
   "max_lead_minutes": 30.0,
   "interpretation": "Same-book last observed pregame quotes within 30 minutes; not exact closes or proof of positive EV.",
   "provider_metadata": {
-    "odds_source": "odds_api_io",
-    "selected_bookmakers": [
-      "DraftKings",
-      "FanDuel"
-    ],
-    "available_events": 0,
-    "requested_events": 0,
-    "truncated": false,
-    "event_count": 0,
-    "total_markets": 0,
-    "timestamped_total_markets": 0,
-    "errors": [],
-    "american_rounding": "none; exact decimal_price and equivalent float American odds retained"
+    "status": "no_targets_next_24_hours",
+    "event_count": 0
   },
   "observation_count": 169181,
-  "snapshot": "data/runtime/closing/quotes-20261205T221544065975Z.json.gz"
+  "snapshot": "data/runtime/closing/quotes-20261206T032800364898Z.json.gz"
 }
