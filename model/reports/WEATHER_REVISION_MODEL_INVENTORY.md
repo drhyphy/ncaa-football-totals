@@ -1,6 +1,6 @@
 # Label-free weather-revision model inventory
 
-274 archived captures: 272 scheduled and 2 manual. They contain 238 distinct requested GFS initialization(s). There are **86 designated primary games**, 0 source/receipt-verified probability-input pairs and 0 source/receipt-verified movement-input pairs. No model is fitted and no edge is estimated.
+275 archived captures: 273 scheduled and 2 manual. They contain 239 distinct requested GFS initialization(s). There are **86 designated primary games**, 0 source/receipt-verified probability-input pairs and 0 source/receipt-verified movement-input pairs. No model is fitted and no edge is estimated.
 
 The observable selection rule is the first archived scheduled capture starting 24–48 hours before the pre-weather cohort kickoff. It is selected before weather, quotes or audit availability are checked. The immediately preceding archived scheduled capture must be 4–8 hours older, with a requested initialization exactly six hours earlier and unchanged context, coordinates, request options and valid hours. Missing data excludes that designated game; a later successful capture or an older successful predecessor cannot replace it.
 
@@ -280,6 +280,7 @@ The observable selection rule is the first archived scheduled capture starting 2
 | 2026-12-13T05:13:13.668493Z | season / schedule | 2026-12-12T18:00:00Z | 0 | 0 | 0 | 0 | unverified |
 | 2026-12-13T22:50:17.380403Z | season / schedule | 2026-12-13T12:00:00Z | 0 | 0 | 0 | 0 | unverified |
 | 2026-12-14T15:37:56.124418Z | season / schedule | 2026-12-14T06:00:00Z | 0 | 0 | 0 | 0 | unverified |
+| 2026-12-15T14:40:22.985284Z | season / schedule | 2026-12-15T06:00:00Z | 0 | 0 | 0 | 0 | unverified |
 
 Across adjacent archived captures, 365 games have comparable same-initialization weather metadata: 365 changed response-body hashes and 0 unchanged hashes. There are 512 comparable six-hour initialization pairs. These overlapping response observations are not independent training samples; body hashes do not measure the size or direction of a weather revision.
 
