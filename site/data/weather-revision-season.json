@@ -1,6 +1,6 @@
 {
   "schema_version": "weather-revision-season-status-v1",
-  "generated_at": "2026-12-21T16:53:58.446333Z",
+  "generated_at": "2026-12-22T01:23:17.517949Z",
   "phase": "active",
   "status": "attention",
   "message": "The latest collection needs attention. Available archives and failure counts are retained; missing receipts are not filled retrospectively.",
@@ -13,13 +13,13 @@
   "collection_only": true,
   "performance_evaluated": false,
   "active_policy_changed": false,
-  "archived_runs": 263,
+  "archived_runs": 264,
   "invalid_manifests": 0,
-  "partial_or_failed_runs": 263,
+  "partial_or_failed_runs": 264,
   "latest": {
-    "capture_started_at": "2026-12-21T16:53:45.528515Z",
-    "capture_completed_at": "2026-12-21T16:53:45.708128Z",
-    "requested_run": "2026-12-21T06:00:00Z",
+    "capture_started_at": "2026-12-22T01:23:07.215949Z",
+    "capture_completed_at": "2026-12-22T01:23:07.401805Z",
+    "requested_run": "2026-12-21T18:00:00Z",
     "status": "failed",
     "counts": {
       "cohort_games": 0,
@@ -30,19 +30,19 @@
       "paired_two_book_games": 0,
       "total_requests": 1
     },
-    "manifest_sha256": "376e59b29692702f1093926bfa62e1b22766972b6c3e291175073347099bb367"
+    "manifest_sha256": "489ef26ab9b39d8dab83a064f8b097daf3d44a74acf6a09620b0bc9d09bd1b59"
   },
   "game_observation_totals": {
     "cohort_games": 0,
     "weather_available_games": 0,
     "two_book_games": 0,
     "paired_games": 0,
-    "failed_requests": 263,
-    "total_requests": 263,
+    "failed_requests": 264,
+    "total_requests": 264,
     "paired_two_book_games": 0
   },
   "last_workflow_attempt": {
-    "started_at": "2026-12-21T16:53:16.717692Z",
+    "started_at": "2026-12-22T01:22:33.333185Z",
     "outcome": "failure",
     "matching_manifest": true
   },
