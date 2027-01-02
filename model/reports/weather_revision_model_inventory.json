@@ -3,13 +3,13 @@
   "archived_run_enumeration_complete": true,
   "collection_profiles": {
     "pilot": 30,
-    "season": 289
+    "season": 290
   },
   "counts": {
     "adjacent_six_hour_initialization_game_pairs": 512,
-    "archived_runs": 319,
+    "archived_runs": 320,
     "designated_games": 86,
-    "distinct_requested_initializations": 281,
+    "distinct_requested_initializations": 282,
     "independently_audited_input_eligible": 0,
     "independently_audited_runs": 2,
     "manual_runs": 2,
@@ -18,7 +18,7 @@
     "movement_targets_inspected": 0,
     "outcomes_inspected": 0,
     "probability_input_eligible": 0,
-    "scheduled_runs": 317,
+    "scheduled_runs": 318,
     "source_receipt_verified_input_eligible": 0,
     "unknown_trigger_runs": 0,
     "verified_runs": 29
@@ -11874,6 +11874,36 @@
       "requested_run": "2027-01-01T12:00:00Z",
       "run_attempt": "1",
       "run_id": "53197854289",
+      "status": "failed",
+      "trigger": "schedule"
+    },
+    {
+      "capture_completed_at": "2027-01-02T07:43:49.405201Z",
+      "capture_started_at": "2027-01-02T07:43:49.253937Z",
+      "cohort_sha256": null,
+      "collection_profile": "season",
+      "counts": {
+        "cohort_games": 0,
+        "failed_requests": 1,
+        "mature_comparator_games": 0,
+        "paired_games": 0,
+        "paired_two_book_games": 0,
+        "total_requests": 1,
+        "two_book_games": 0,
+        "weather_available_games": 0
+      },
+      "git_commit": "a0eb3e90ee36371d46c0967d1caa0652423cf44a",
+      "integrity": {
+        "errors": [
+          "preweather_cohort_unavailable"
+        ],
+        "verified": false
+      },
+      "manifest_sha256": "7e3542973850e9beb566f8eac5bf1473fcb01895309229828470cf19cf6b19c2",
+      "path": "model/data/runtime/weather_revisions/runs/53267714147-1.json",
+      "requested_run": "2027-01-02T00:00:00Z",
+      "run_attempt": "1",
+      "run_id": "53267714147",
       "status": "failed",
       "trigger": "schedule"
     }
